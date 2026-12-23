@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="109.87647mm"
+   height="100mm"
+   viewBox="0 0 109.87647 100"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   sodipodi:docname="Height of cylinder.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showguides="true"
+     inkscape:zoom="2"
+     inkscape:cx="60.5"
+     inkscape:cy="161.5"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="1358"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g7">
+    <sodipodi:guide
+       position="15.902537,86.700756"
+       orientation="0,-1"
+       id="guide1"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="21.397453,20.804453"
+       orientation="0,-1"
+       id="guide2"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="21.397453,80.433103"
+       orientation="0,-1"
+       id="guide3"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="21.554983,10.660073"
+       orientation="0,-1"
+       id="guide4"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="44.888543,90.660354"
+       orientation="-1,0"
+       id="guide12"
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
+    <sodipodi:guide
+       position="21.555448,86.700756"
+       orientation="1,0"
+       id="guide15"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="3.2219524,73.723953"
+       orientation="-1,0"
+       id="guide18"
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
+    <sodipodi:guide
+       position="39.888543,65.443023"
+       orientation="-1,0"
+       id="guide19"
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
+    <sodipodi:guide
+       position="-43.065379,32.685663"
+       orientation="1,0"
+       id="guide22"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="21.555448,96.886779"
+       orientation="0,-1"
+       id="guide5"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="21.555448,16.8865"
+       orientation="0,-1"
+       id="guide6"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="21.556775,27.070929"
+       orientation="0,-1"
+       id="guide7"
+       inkscape:locked="false" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-83.550107,-105.38664)">
+    <g
+       id="g7"
+       transform="translate(-64.666247,93.025752)">
+      <g
+         id="g2-8"
+         transform="translate(33.099033,-57.069392)">
+        <rect
+           style="fill:#ffffff;stroke:#000000;stroke-width:0.3;stroke-linejoin:bevel"
+           id="rect8-8"
+           width="26.666822"
+           height="75.424858"
+           x="123.33904"
+           y="74.831215"
+           rx="0"
+           ry="0" />
+        <path
+           id="path12-2"
+           style="display:inline;fill:#ffffff;stroke:#000000;stroke-width:0.3;stroke-linejoin:bevel;stroke-dasharray:none"
+           d="m 123.33927,74.83121 v 75.42486 a 40,40 0 0 0 13.33303,2.28771 40,40 0 0 0 13.33356,-2.28771 V 74.83121 A 40,40 0 0 0 136.6723,72.5435 40,40 0 0 0 123.33927,74.83121 Z" />
+        <path
+           id="path11-4"
+           style="display:inline;fill:#ffffff;stroke:#000000;stroke-width:0.3;stroke-linejoin:bevel;stroke-dasharray:none"
+           d="m 123.33927,74.83121 v 75.42486 a 40,40 0 0 0 26.66659,-37.71243 40,40 0 0 0 -26.66659,-37.71243 z" />
+        <path
+           id="circle2-5"
+           style="display:inline;fill:#ffffff;stroke:#000000;stroke-width:0.3;stroke-linejoin:bevel;stroke-dasharray:none"
+           d="m 150.00587,74.831213 a 39.999224,40 0 0 0 -26.66659,37.712427 39.999224,40 0 0 0 26.66659,37.71243 z" />
+        <path
+           style="display:none;fill:none;stroke:#000000;stroke-width:0.3;stroke-linejoin:bevel"
+           d="m 136.67237,65.0875 v 94.91233"
+           id="path7-5"
+           inkscape:label="SHawarma axis" />
+        <path
+           id="path51"
+           style="display:inline;fill:none;stroke:#000000;stroke-width:0.3;stroke-linejoin:bevel;stroke-dasharray:1.8, 1.8;stroke-dashoffset:0"
+           d="M 136.67277,142.35817 A 40,40 0 0 0 150.00609,112.54385 40,40 0 0 0 136.67277,82.729522" />
+      </g>
+      <g
+         id="g55"
+         transform="translate(156.2276,-45.65001)"
+         style="display:none"
+         sodipodi:insensitive="true">
+        <g
+           id="g54"
+           transform="matrix(2.0005291,0,0,1,-17.658518,-2.02885)"
+           style="stroke-width:0.707014">
+          <path
+             style="fill:none;stroke:#000000;stroke-width:0.212104;stroke-linejoin:bevel;stroke-dasharray:none;stroke-dashoffset:0"
+             d="M 8.8269241,104.02885 H 22.262016"
+             id="path52" />
+          <path
+             style="fill:none;stroke:#000000;stroke-width:0.212104;stroke-linejoin:bevel;stroke-dasharray:none;stroke-dashoffset:0"
+             d="m 22.262016,102.02885 v 4"
+             id="path53" />
+          <path
+             style="fill:none;stroke:#000000;stroke-width:0.212104;stroke-linejoin:bevel;stroke-dasharray:none;stroke-dashoffset:0"
+             d="m 8.826924,102.02885 v 4"
+             id="path54" />
+        </g>
+        <text
+           xml:space="preserve"
+           style="font-weight:500;font-size:7.05556px;line-height:7.05555px;font-family:'CMU Bright';-inkscape-font-specification:'CMU Bright Medium';font-variant-numeric:tabular-nums;letter-spacing:-0.182563px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:0;fill:#000000;stroke:none;stroke-width:0.3;stroke-linejoin:bevel;stroke-dasharray:none;stroke-dashoffset:0"
+           x="12.038542"
+           y="107.81771"
+           id="text54"
+           transform="translate(0.0220657,1.0583333)"><tspan
+             id="tspan54"
+             style="font-size:7.05556px;line-height:7.05555px;fill:#000000;stroke:none;stroke-width:0.3"
+             x="12.038542"
+             y="107.81771">f</tspan></text>
+      </g>
+      <g
+         id="g6"
+         transform="matrix(0,-0.7612341,1,0,91.076047,32.420714)"
+         style="display:inline;stroke-width:1.14615">
+        <path
+           style="fill:none;stroke:#000000;stroke-width:0.343845;stroke-linejoin:bevel;stroke-dasharray:none;stroke-dashoffset:0"
+           d="m 22.262016,102.02885 v 4"
+           id="path5" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:0.343845;stroke-linejoin:bevel;stroke-dasharray:none;stroke-dashoffset:0"
+           d="m 8.881084,102.02885 v 4"
+           id="path6" />
+      </g>
+      <g
+         id="g9"
+         transform="matrix(0,-4.4382763,1,0,91.076047,124.50634)"
+         style="display:inline;stroke-width:0.474672">
+        <path
+           style="fill:none;stroke:#000000;stroke-width:0.379737;stroke-linejoin:bevel;stroke-dasharray:none;stroke-dashoffset:0"
+           d="M 6.5412679,104.02885 H 24.547671"
+           id="path7" />
+      </g>
+      <g
+         id="g14"
+         transform="matrix(0,-0.7612341,1,0,91.076047,102.19374)"
+         style="display:inline;stroke-width:1.14615">
+        <path
+           style="display:inline;fill:none;stroke:#000000;stroke-width:0.343845;stroke-linejoin:bevel;stroke-dasharray:none;stroke-dashoffset:0"
+           d="m 22.207179,102.02885 v 4"
+           id="path13"
+           inkscape:label="path13 !" />
+        <path
+           style="display:inline;fill:none;stroke:#000000;stroke-width:0.343845;stroke-linejoin:bevel;stroke-dasharray:none;stroke-dashoffset:0"
+           d="m 8.826924,102.02885 v 4"
+           id="path14" />
+      </g>
+      <circle
+         style="fill:none;stroke:#ff2a2a;stroke-width:0.300001;stroke-linejoin:bevel;stroke-dasharray:none"
+         id="circle17"
+         cx="196.68748"
+         cy="105.93418"
+         r="2" />
+      <text
+         xml:space="preserve"
+         style="font-weight:500;font-size:6.35px;line-height:6.34999px;font-family:'CMU Serif';-inkscape-font-specification:'CMU Serif Medium';font-variant-numeric:tabular-nums;letter-spacing:-0.182563px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;fill:none;stroke:#000000;stroke-width:0.3;stroke-linejoin:bevel;stroke-dasharray:none;stroke-dashoffset:0"
+         x="200.48671"
+         y="108.01674"
+         id="text17"><tspan
+           sodipodi:role="line"
+           id="tspan17"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;line-height:6.34999px;font-family:'CMU Serif';-inkscape-font-specification:'CMU Serif';fill:#000000;stroke:none;stroke-width:0.3;stroke-dasharray:none"
+           x="200.48671"
+           y="108.01674">Intersection points</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;line-height:6.34999px;font-family:'CMU Serif';-inkscape-font-specification:'CMU Serif';font-variant-numeric:tabular-nums;letter-spacing:-0.182563px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;fill:#000000;stroke:none;stroke-width:0.3;stroke-linejoin:bevel;stroke-dasharray:none;stroke-dashoffset:0"
+         x="201.26825"
+         y="57.100086"
+         id="text18"><tspan
+           sodipodi:role="line"
+           id="tspan18"
+           style="font-size:6.35px;line-height:6.34999px;stroke-width:0.3"
+           x="201.26825"
+           y="57.100086">Height of cylinder, <tspan
+   style="font-style:italic"
+   id="tspan1">h</tspan> </tspan></text>
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-linejoin:bevel;stroke-dasharray:0.3, 0.6;stroke-dashoffset:0"
+         d="M 151.43831,15.474106 H 188.1049"
+         id="path19" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#path19"
+         id="use19"
+         transform="translate(1.9771152e-4,10.186024)" />
+      <circle
+         style="fill:none;stroke:#ff2a2a;stroke-width:0.3;stroke-linejoin:bevel;stroke-dasharray:none"
+         id="path15"
+         cx="169.77083"
+         cy="25.660606"
+         r="1.11291" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#path19"
+         id="use20"
+         transform="translate(3.1642886e-4,69.814772)" />
+      <circle
+         style="fill:none;stroke:#ff2a2a;stroke-width:0.3;stroke-linejoin:bevel;stroke-dasharray:none"
+         id="circle15"
+         cx="169.7718"
+         cy="85.288368"
+         r="1.11291" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#path19"
+         id="use21"
+         transform="translate(-3.3238867e-6,80.000282)" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;line-height:6.34997px;font-family:'CMU Serif';-inkscape-font-specification:'CMU Serif';font-variant-numeric:tabular-nums;letter-spacing:-0.182563px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;fill:#000000;stroke:none;stroke-width:0.3;stroke-linejoin:bevel;stroke-dasharray:0.3, 0.600001;stroke-dashoffset:0"
+         x="207.68602"
+         y="22.78898"
+         id="text21"><tspan
+           sodipodi:role="line"
+           id="tspan21"
+           style="fill:#000000;stroke:none;stroke-width:0.3"
+           x="207.68602"
+           y="22.78898">Not included</tspan></text>
+      <use
+         x="0"
+         y="0"
+         xlink:href="#text21"
+         id="use22"
+         transform="translate(-1.5466966e-8,69.845192)" />
+      <rect
+         style="fill:none;stroke:none;stroke-width:0.600001;stroke-linejoin:bevel"
+         id="rect1"
+         width="109.87647"
+         height="100"
+         x="148.21635"
+         y="12.360891"
+         rx="0.0296936"
+         ry="0.0296936"
+         inkscape:label="Transparent bg rectangle" />
+    </g>
+  </g>
+</svg>

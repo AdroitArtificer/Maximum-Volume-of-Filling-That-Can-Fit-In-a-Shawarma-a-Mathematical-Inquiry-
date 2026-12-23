@@ -1,0 +1,1622 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+\usepackage[section]{placeins}
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children no
+\language american
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement class
+\float_alignment center
+\paperfontsize default
+\spacing onehalf
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered true
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder true
+\pdf_colorlinks false
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize a4
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package refstyle
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008080
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation skip
+\defskip halfline
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content true
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\ddf}{\frac{d}{d\text{f}}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\otp}{\frac{1}{2\pi}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\tf}{\therefore}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Title
+Maximum volume of filling that can fit in a shawarma – a mathematical inquiry
+\end_layout
+
+\begin_layout Author
+by Mimar Aalam
+\end_layout
+
+\begin_layout Date
+Version 3.0 2026-12-10
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset toc
+LatexCommand tableofcontents
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Introduction
+\end_layout
+
+\begin_layout Standard
+One day,
+ I decided to have a shawarma – consisting of roasted chicken rolled up in a flatbread – for breakfast.
+ I tried to stuff the shawarma with as much of the chicken as I could,
+ until the bread tore and my shawarma fell apart,
+ much to my dismay.
+ Intrigued,
+ I wondered – what is the maximum volume of filling that could fit in a shawarma,
+ without spilling out the ends?
+ 
+\end_layout
+
+\begin_layout Standard
+Let us approximate the shape of the filling as a cylinder.
+ If the flatbread used to make the shawarma was a square or rectangle,
+ then determining the volume of the cylinder would be trivial.
+ However,
+ since the flatbread is circular (forms a disc) the height of the cylinder is always less than the diameter of the flatbread,
+ and it varies depending on the length of flatbread used to form the flaps.
+ As the size of the flaps increase,
+ the height of the cylinder increases,
+ but the radius of the cylinder decreases;
+ thus the volume-maximizing value of f is not immediately evident.
+ In this paper we seek to derive a function 
+\begin_inset Formula $v(\text{f})$
+\end_inset
+
+ that has input f
+\emph on
+,
+
+\emph default
+ the length of the flaps,
+ and output 
+\begin_inset Formula $v(\text{f})$
+\end_inset
+
+,
+ the volume of the cylinder of fillings;
+ as well as determining the maximum value of this function.
+ At the end,
+ we have included a model of the shawarma that can be printed out on paper,
+ cut out and folded,
+ in hopes that a tactile model will help the reader understand the (admittedly rather abstract) diagrams and arguments laid out in the paper.
+ 
+\end_layout
+
+\begin_layout Section
+Assumptions and Definitions
+\end_layout
+
+\begin_layout Itemize
+I shall refer to the object in question (which could also be called a shawarma,
+ wrap,
+ burrito,
+ or gyro etc.) as a shawarma;
+ and I shall refer to the flatbread (which could also be called a pita,
+ tortilla,
+ or lavash etc.) as a disc – for the sake of simplicity.
+\end_layout
+
+\begin_layout Itemize
+The shawarma is formed from a circular disc of flatbread,
+ with radius equal to 1 unit,
+ as shown in Fig.
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Disc-of-radius-1"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+The shawarma is formed when the disc is folded and partly overlaps itself,
+ forming a cylindrical solid,
+ but with open ends.
+ The length of the disc that overlaps itself is referred to as the 
+\emph on
+flaps 
+\emph default
+or f.
+ The valid range of values for f is 
+\begin_inset Formula $0<\text{f}<1$
+\end_inset
+
+.
+ The flaps do not overlap each other at an angle;
+ they are aligned parallel to the axis of the cylinder.
+ Different values of f and side views of the corresponding shawarmas formed are shown in Fig.
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Diff_value_f_burrito"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+The shawarma filling takes the form of a cylinder,
+ with the curved/lateral surface or sides covered by the flatbread,
+ while the top and bottom (circular faces) are not covered by the flatbread.
+ Therefore the net of the cylinder is a rectangle,
+ since the top and bottom circular faces of the cylinder are removed.
+ 
+\end_layout
+
+\begin_layout Itemize
+The height of the cylinder,
+ 
+\begin_inset Formula $h$
+\end_inset
+
+,
+ is the distance between the two points where the folded disc intersects itself.
+ Any volume beyond this region is not fully surrounded by the folded disc and so is not included in the cylinder,
+ as shown in Fig.
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Height_of_filling_cylinder"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Flatbread disc.svg
+	width 10cm
+	groupId Group_v1
+
+\end_inset
+
+
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Disc with radius 1.
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Disc-of-radius-1"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename shawarmas for different values of f.svg
+	width 13cm
+
+\end_inset
+
+
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Different values of f and the resulting shawarmas.
+ 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Diff_value_f_burrito"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Height of cylinder.svg
+	width 15cm
+
+\end_inset
+
+
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Height of the cylinder of fillings.
+ (Side view) 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Height_of_filling_cylinder"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Upper Bound on Volume
+\end_layout
+
+\begin_layout Standard
+Let us determine a sensible upper bound for the volume.
+ The volume of the cylinder of fillings must be less than the volume of a cylinder with a net of a square that circumscribes the disc,
+ for any value of f.
+ We shall refer to this cylinder as 
+\begin_inset Quotes eld
+\end_inset
+
+the larger cylinder
+\begin_inset Quotes erd
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Let the net of the larger cylinder be a square that circumscribes the disc,
+ as shown in Fig.
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Upper-bound-cylinder-net"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+.
+ Therefore the square has height and width of 2 units.
+ The cylinder formed from the square net has a circumference of 2 units and height of 2 units.
+ Let the height of the cylinder be 
+\begin_inset Formula $h_{UB}$
+\end_inset
+
+ and the radius of the cylinder be 
+\begin_inset Formula $r_{UB}$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\begin{aligned}\text{Circumference of the larger cylinder} & =2\\
+2\pi r_{UB} & =2\\
+r_{UB} & =\frac{2}{2\pi}\\
+ & =\frac{1}{\pi}
+\end{aligned}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+Substitute 
+\begin_inset Formula $\ensuremath{r_{UB}=\frac{1}{\pi},\,h_{UB}=2}$
+\end_inset
+
+ into 
+\begin_inset Formula $\text{Volume}=\pi r^{2}h$
+\end_inset
+
+:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\begin{aligned}V & =2\pi\left(\frac{1}{\pi}\right)^{2}\\
+ & =\frac{2}{\pi}\text{ units}^{3}\\
+ & \approx0.637\text{ units}^{3}\text{ (3 s.f)}
+\end{aligned}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Therefore a sensible upper bound on the maximum volume of filling is 0.637 units
+\begin_inset script superscript
+
+\begin_layout Plain Layout
+3
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename Upper bound on volume_circle.svg
+	width 15cm
+
+\end_inset
+
+
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Net of the larger cylinder (upper bound on volume)
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Upper-bound-cylinder-net"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Deriving a General Formula For Volume
+\end_layout
+
+\begin_layout Standard
+Let the radius of the disc be 
+\begin_inset Formula $r_{d}$
+\end_inset
+
+,
+ the lengths of the flaps be f,
+ the radius of the cylinder be 
+\begin_inset Formula $r_{t}$
+\end_inset
+
+,
+ and the height of the cylinder be 
+\begin_inset Formula $h$
+\end_inset
+
+.
+ The circumference of (the circular faces of) the cylinder is equal to the diameter of the disc minus f,
+ since a region of the disc with length f overlaps itself when folded into a shawarma;
+ since the diameter of the disc is 2,
+ the circumference of the cylinder is 
+\begin_inset Formula $2-\text{f}$
+\end_inset
+
+,
+ as shown in Fig.
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:Top-view-burrito-f-overlap"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ (See that the circumference is 
+\begin_inset Formula $2-2\text{f}+\text{f}=2-\text{f})$
+\end_inset
+
+.
+ The circumference of a circle is equal to 
+\begin_inset Formula $2\pi r$
+\end_inset
+
+,
+ allowing us to find the value of 
+\begin_inset Formula $r_{t}$
+\end_inset
+
+ in terms of f.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\begin{aligned}\text{Circumference of cylinder} & =2-\text{f}\\
+2\pi r_{t} & =2-\text{f}\\
+r_{t} & =\frac{2-\text{f}}{2\pi}
+\end{aligned}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement p
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename shawarma top view overlap f.svg
+
+\end_inset
+
+
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Top view of a shawarma and the overlapping regions 
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:Top-view-burrito-f-overlap"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+A diagram of the disc and the net of the cylinder is shown in Fig.
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:pythagorean-cylinder-height"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Itemize
+The disc has a boundary circle (circle forms the perimeter of the disc) with center O and radius 
+\begin_inset Formula $OP_{1}$
+\end_inset
+
+ of length 1.
+ (
+\begin_inset Formula $OP_{1}=r_{d}=1$
+\end_inset
+
+).
+ 
+\end_layout
+
+\begin_layout Itemize
+Points 
+\begin_inset Formula $P_{1},P_{2},P_{3},P_{4}$
+\end_inset
+
+ lie on the circle.
+\end_layout
+
+\begin_layout Itemize
+Points 
+\begin_inset Formula $A_{1},B_{1},C_{1},A_{2},B_{2},C_{2}$
+\end_inset
+
+ lie on a (horizontal) diameter of the circle.
+\end_layout
+
+\begin_layout Itemize
+The diameter of the circle is 
+\begin_inset Formula $A_{1}A_{2}=2$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Rectangle 
+\begin_inset Formula $P_{1}P_{2}P_{3}P_{4}$
+\end_inset
+
+ is the net of the cylinder (without the top and bottom circular faces).
+\end_layout
+
+\begin_layout Itemize
+The height of the cylinder,
+ 
+\begin_inset Formula $h$
+\end_inset
+
+,
+ is 
+\begin_inset Formula $P_{1}P_{4}$
+\end_inset
+
+ (which is also equal to 
+\begin_inset Formula $P_{2}P_{3}$
+\end_inset
+
+).
+ 
+\begin_inset Formula $P_{1}P_{4}$
+\end_inset
+
+ is a chord of the circle.
+ The height of the cylinder is the height of the rectangular net.
+\end_layout
+
+\begin_layout Itemize
+The circumference of (the circular faces of) the cylinder is 
+\begin_inset Formula $2-\text{f}=B_{1}B_{2}$
+\end_inset
+
+ (which is also equal to 
+\begin_inset Formula $P_{1}P_{2}$
+\end_inset
+
+ and 
+\begin_inset Formula $P_{3}P_{4}$
+\end_inset
+
+).
+ The circumference of the cylinder is equal to the width of the rectangular net.
+\end_layout
+
+\begin_layout Itemize
+The length of each of the flaps,
+ f,
+ is equal to 
+\begin_inset Formula $A_{1}C_{1}$
+\end_inset
+
+ and 
+\begin_inset Formula $A_{2}C_{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+A perpendicular 
+\begin_inset Formula $B_{1}O$
+\end_inset
+
+ can be dropped from the center of the circle 
+\begin_inset Formula $O$
+\end_inset
+
+ to the chord 
+\begin_inset Formula $P_{1}P_{4}$
+\end_inset
+
+ to form a right-angled triangle 
+\begin_inset Formula $B_{1}OP_{1}.$
+\end_inset
+
+ This allows the value of 
+\begin_inset Formula $h$
+\end_inset
+
+ to be calculated in terms of f using the Pythagorean theorem.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $OP_{1}$
+\end_inset
+
+ is a radius of the circle,
+ so 
+\begin_inset Formula $OP_{1}=1.$
+\end_inset
+
+ 
+\begin_inset Formula $B_{1}P_{1}$
+\end_inset
+
+ is equal to half of 
+\begin_inset Formula $P_{1}P_{4}$
+\end_inset
+
+ so 
+\begin_inset Formula $B_{1}P_{1}=\frac{h}{2}$
+\end_inset
+
+.
+ (Full explanation:
+ 
+\begin_inset Formula $P_{1}P_{4}=h$
+\end_inset
+
+,
+ 
+\begin_inset Formula $B_{1}P_{1}+B_{1}P_{4}=P_{1}P_{4}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $B_{1}P_{1}=B_{1}P_{4}$
+\end_inset
+
+ because of symmetry,
+ 
+\begin_inset Formula $\tf2B_{1}P_{1}=h$
+\end_inset
+
+ and 
+\begin_inset Formula $B_{1}P_{1}=\frac{h}{2}$
+\end_inset
+
+).
+ 
+\begin_inset Formula $B_{1}O$
+\end_inset
+
+ is half of 
+\begin_inset Formula $B_{1}B_{2}$
+\end_inset
+
+ so 
+\begin_inset Formula $B_{1}O=\frac{2-\text{f}}{2}=1-\frac{\text{f}}{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\begin{aligned}(B_{1}P_{1})^{2}+(B_{1}O)^{2} & =(OP_{1})^{2}\\
+\left(\frac{h}{2}\right)^{2}+\left(1-\frac{\text{f}}{2}\right)^{2} & =1^{2}\\
+\frac{h^{2}}{4}+\left(\frac{\text{f}^{2}}{4}-\text{f}+1\right) & =1\\
+h^{2}+\text{f}^{2}-4\text{f}+4 & =4\\
+h^{2} & =-\text{f}^{2}+4\text{f}\\
+h & =-\sqrt{-\text{f}^{2}+4\text{f}}\text{ (rej, \ensuremath{h\geqslant0}) or }+\sqrt{-\text{f}^{2}+4\text{f}}\\
+\tf h & =\sqrt{-\text{f}^{2}+4\text{f}}
+\end{aligned}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\begin{aligned}\text{Volume of cylinder} & =\pi r^{2}_{t}h\\
+V & =\pi\left(\frac{2-\text{f}}{2\pi}\right)^{2}\left(\sqrt{-\text{f}^{2}+4\text{f}}\right)\\
+ & =\pi\left(\frac{\text{f}^{2}-4\text{f}+4}{4\pi^{2}}\right)\left(\sqrt{-\text{f}^{2}+4\text{f}}\right)\\
+ & =\left(\frac{1}{4\pi}\right)\left(\text{f}^{2}-4\text{f}+4\right)\left(\sqrt{-\text{f}^{2}+4\text{f}}\right)
+\end{aligned}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Thus the function for volume of the cylinder is 
+\begin_inset Formula $v(\text{f})=\left(\frac{1}{4\pi}\right)\left(\text{f}^{2}-4\text{f}+4\right)\left(\sqrt{-\text{f}^{2}+4\text{f}}\right)$
+\end_inset
+
+ for 
+\begin_inset Formula $0<\text{f}<1.$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Comment
+status collapsed
+
+\begin_layout Plain Layout
+OLD ERRONEOUS DEPRECATED FOR REFERENCE ONLY
+\end_layout
+
+\begin_layout Plain Layout
+The endpoints of 
+\begin_inset Formula $h$
+\end_inset
+
+ have to lie on the circle;
+ 
+\begin_inset Formula $h$
+\end_inset
+
+ must be a chord of the circle.
+ Since 
+\begin_inset Formula $r_{d}$
+\end_inset
+
+ is known,
+ a perpendicular can be dropped from the center of the disc to h,
+ creating a right-angled triangle and allowing the value of 
+\begin_inset Formula $h$
+\end_inset
+
+ in terms of f to be calculated using the Pythagorean theorem,
+ shown in Fig.
+ 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:pythagorean-cylinder-height"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Formula 
+\begin{equation}
+\begin{aligned}\left(\frac{h}{2}\right)^{2}+\left(\frac{2-2\text{f}}{2}\right)^{2} & =r^{2}_{d}\\
+\frac{h^{2}}{4}+(1-\text{f})^{2} & =1^{2}\\
+\frac{h^{2}}{4}+1-2\text{f}+\text{f}^{2} & =1\\
+\frac{h^{2}}{4} & =2\text{f}-\text{f}^{2}\\
+h^{2} & =4(2\text{f}-\text{f}^{2})\\
+h & =\pm\,2\sqrt{2\text{f}-\text{f}^{2}}\\
+ & =2\sqrt{2\text{f}-\text{f}^{2}},\,\,h>0
+\end{aligned}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Formula 
+\begin{equation}
+\begin{aligned}\text{Volume of cylinder} & =\pi r^{2}_{t}h\\
+ & =\pi\left(\frac{2-\text{f}}{2\pi}\right)^{2}\left(2\sqrt{2\text{f}-\text{f}^{2}}\right)\\
+ & =\pi\left(\frac{\text{f}^{2}-4\text{f}+4}{4\pi^{2}}\right)\left(2\sqrt{2\text{f}-\text{f}^{2}}\right)\\
+ & =\left(\frac{\text{f}^{2}-4\text{f}+4}{2\pi}\right)\left(\sqrt{2\text{f}-\text{f}^{2}}\right)\text{ for }0<\text{f}<1
+\end{aligned}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+Thus the function for volume of the cylinder is 
+\begin_inset Formula $v(\text{f})=\left(\frac{\text{f}^{2}-4\text{f}+4}{2\pi}\right)\left(\sqrt{2\text{f}-\text{f}^{2}}\right)\text{ for }0<\text{f}<1.$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Note Comment
+status collapsed
+
+\begin_layout Plain Layout
+This TeX code shifts the figure 2cm to the left and so allows it to ignore/override the margin
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+\backslash
+hspace*{-2cm}
+\end_layout
+
+\end_inset
+
+
+\begin_inset Graphics
+	filename h and the pythagorean theorem v_current added rectangle net.svg
+	width 15cm
+
+\end_inset
+
+
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Determining the height of the cylinder with the Pythagorean theorem
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:pythagorean-cylinder-height"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Finding The Maximum Volume
+\end_layout
+
+\begin_layout Standard
+To find the maximum of v(f),
+ we take the derivative of v(f) and set it to 0.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\begin{aligned}\frac{dv}{d\text{f}} & =\frac{d}{d\text{f}}\left[\left(\frac{1}{4\pi}\right)\left(\text{f}^{2}-4\text{f}+4\right)\left(\sqrt{-\text{f}^{2}+4\text{f}}\right)\right]\\
+ & =\frac{1}{4\pi}\frac{d}{d\text{f}}\left[\left(\text{f}^{2}-4\text{f}+4\right)\left(-\text{f}^{2}+4\text{f}\right)^{\frac{1}{2}}\right]\\
+ & =\frac{1}{4\pi}\left[\left(-\text{f}^{2}+4\text{f}\right)^{\frac{1}{2}}\frac{d}{d\text{f}}\left(\text{f}^{2}-4\text{f}+4\right)+\left(\text{f}^{2}-4\text{f}+4\right)\frac{d}{d\text{f}}\left(-\text{f}^{2}+4\text{f}\right)^{\frac{1}{2}}\right]\\
+ & =\frac{1}{4\pi}\left[\left(-\text{f}^{2}+4\text{f}\right)^{\frac{1}{2}}\left(2\text{f}-4\right)+\left(\text{f}^{2}-4\text{f}+4\right)\left(\frac{1}{2}\right)\left(-\text{f}^{2}+4\text{f}\right)^{-\frac{1}{2}}\left(-2\text{f}+4\right)\right]\\
+ & =\frac{1}{4\pi}\left[\left(-\text{f}^{2}+4\text{f}\right)^{\frac{1}{2}}\left(2\text{f}-4\right)+\left(\text{f}^{2}-4\text{f}+4\right)\left(-\text{f}^{2}+4\text{f}\right)^{-\frac{1}{2}}\left(-\text{f}+2\right)\right]\\
+ & =\frac{1}{4\pi}\left[\text{f}-2\right]\left[2\left(-\text{f}^{2}+4\text{f}\right)^{\frac{1}{2}}+\left(-1\right)\left(\text{f}^{2}-4\text{f}+4\right)\left(-\text{f}^{2}+4\text{f}\right)^{-\frac{1}{2}}\right]\\
+ & =\frac{1}{4\pi}\left[\text{f}-2\right]\left[-\text{f}^{2}+4\text{f}\right]^{\frac{1}{2}}\left[2+\left(-1\right)\left(\text{f}^{2}-4\text{f}+4\right)\left(-\text{f}^{2}+4\text{f}\right)^{-1}\right]\\
+ & =\frac{1}{4\pi}\left[\text{f}-2\right]\left[-\text{f}^{2}+4\text{f}\right]^{\frac{1}{2}}\left[2+\frac{-\text{f}^{2}+4\text{f}-4}{-\text{f}^{2}+4\text{f}}\right]\\
+ & =\frac{1}{4\pi}\left[\text{f}-2\right]\left[-\text{f}^{2}+4\text{f}\right]^{\frac{1}{2}}\left[2+\frac{-\text{f}^{2}+4\text{f}}{-\text{f}^{2}+4\text{f}}+\frac{-4}{-\text{f}^{2}+4\text{f}}\right]\\
+ & =\frac{1}{4\pi}\left[\text{f}-2\right]\left[-\text{f}^{2}+4\text{f}\right]^{\frac{1}{2}}\left[2+1+\frac{-4}{-\text{f}^{2}+4\text{f}}\right]\\
+ & =\frac{1}{4\pi}\left[\text{f}-2\right]\left[-\text{f}^{2}+4\text{f}\right]^{\frac{1}{2}}\left[3+\frac{4}{\text{f}^{2}-4\text{f}}\right]
+\end{aligned}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Since 
+\begin_inset Formula $\frac{dv}{d\text{f}}=0$
+\end_inset
+
+ at the maxima (and minima):
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\begin{aligned}\frac{dv}{d\text{f}} & =0\\
+\frac{1}{4\pi}\left[\text{f}-2\right]\left[-\text{f}^{2}+4\text{f}\right]^{\frac{1}{2}}\left[3+\frac{4}{\text{f}^{2}-4\text{f}}\right] & =0
+\end{aligned}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\tf\text{f}-2=0\text{ or }\left[-\text{f}^{2}+4\text{f}\right]^{\frac{1}{2}}=0\text{ or }3+\frac{4}{\text{f}^{2}-4\text{f}}=0:
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{align*}
+\text{f}-2 & =0 & \left[-\text{f}^{2}+4\text{f}\right]^{\frac{1}{2}} & =0 & 3+\frac{4}{\text{f}^{2}-4\text{f}} & =0\\
+\text{f} & =2\text{ (rej.) } & -\text{f}^{2}+4\text{f} & =0 & 3\left(\text{f}^{2}-4\text{f}\right)+4 & =0\\
+ &  & \text{f}\left(-\text{f}+4\right) & =0 & 3\text{f}^{2}-12\text{f}+4 & =0\\
+ &  & \text{f}=0\text{ (rej.) or }\text{f} & =4\text{ (rej.)} & \text{f} & =\frac{-(-12)\pm\sqrt{(-12)^{2}-4(3)(4)}}{(2)(3)}\\
+ &  &  &  & \text{f}=\frac{6+2\sqrt{6}}{3}\text{ (rej.)}\text{ or }\text{f} & =\frac{6-2\sqrt{6}}{3}\\
+ &  &  &  &  & \approx0.367\text{ (3 s.f)}
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Substitute these values of f into 
+\begin_inset Formula $v(\text{f})=\left(\frac{1}{4\pi}\right)\left(\text{f}^{2}-4\text{f}+4\right)\left(\sqrt{-\text{f}^{2}+4\text{f}}\right):$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Comment
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset Formula 
+\begin{equation}
+\begin{aligned}v(0) & =\left(\frac{1}{4\pi}\right)\left(\text{0}^{2}-4(0)+4\right)\left(\sqrt{-\text{0}^{2}+4(0)}\right)\\
+ & =0
+\end{aligned}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\begin{aligned}v\left(\frac{6-2\sqrt{6}}{3}\right) & =\left(\frac{1}{4\pi}\right)\left(\left(\frac{6-2\sqrt{6}}{3}\right)^{2}-4\left(\frac{6-2\sqrt{6}}{3}\right)+4\right)\left(\sqrt{-\left(\frac{6-2\sqrt{6}}{3}\right)^{2}+4\left(\frac{6-2\sqrt{6}}{3}\right)}\right)\\
+ & =\left(\frac{1}{4\pi}\right)\left(\frac{8}{3}\right)\left(\frac{2\sqrt{3}}{3}\right)\\
+ & =\frac{4\sqrt{3}}{9\pi}\\
+ & \approx0.245\text{ (3 s.f.)}
+\end{aligned}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Comment
+status collapsed
+
+\begin_layout Plain Layout
+OLD ERRONEOUS DEPRECATED JUST IN CASE
+\begin_inset Formula 
+\begin{equation}
+\begin{aligned}v\left(2\right) & =\left(\frac{1}{4\pi}\right)\left(\text{2}^{2}-4(2)+4\right)\left(\sqrt{-2^{2}+4(2)}\right)\\
+ & =0
+\end{aligned}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Therefore the value of f that maximizes 
+\begin_inset Formula $v\text{(f)}$
+\end_inset
+
+ is 
+\begin_inset Formula $\frac{6-2\sqrt{6}}{3}$
+\end_inset
+
+ units;
+ and the maximum value of 
+\begin_inset Formula $v(\text{f)}$
+\end_inset
+
+ and therefore volume is 
+\begin_inset Formula $\frac{4\sqrt{3}}{9\pi}$
+\end_inset
+
+ 
+\begin_inset Formula $\text{units}^{3}$
+\end_inset
+
+ (3 s.f.).
+ The length of the flaps that maximizes the volume of the cylinder is approximately 0.367 of the radius of the disc.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Comment
+status collapsed
+
+\begin_layout Plain Layout
+subst f = 0 and f = 2 and show that they are wrong
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Comment
+status collapsed
+
+\begin_layout Plain Layout
+OLD ERRONEOUS DEPRECATED FOR REFERENCE ONLY
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Formula 
+\begin{equation}
+\begin{aligned}\frac{dv}{d\text{f}} & =\ddf\left(\frac{\text{f}^{2}-4\text{f}+4}{2\pi}\sqrt{2\text{f}-\text{f}^{2}}\right)\\
+ & =\frac{1}{2\pi}\ddf\left(\left(\text{f}^{2}-4\text{f}+4\right)\left(2\text{f}-\text{f}^{2}\right)^{\frac{1}{2}}\right)\\
+ & =\frac{1}{2\pi}\left(\left(2\text{f}-\text{f}^{2}\right)^{\frac{1}{2}}\ddf\left(\text{f}^{2}-4\text{f}+4\right)+\left(\text{f}^{2}-4\text{f}+4\right)\ddf\left(2\text{f}-\text{f}^{2}\right)^{\frac{1}{2}}\right)\\
+ & =\frac{1}{2\pi}\left(\left(2\text{f}-\text{f}^{2}\right)^{\frac{1}{2}}\left(2\text{f}-4\right)+\left(\text{f}^{2}-4\text{f}+4\right)\left(\frac{1}{2}\right)\left(2\text{f}-\text{f}^{2}\right)^{-\frac{1}{2}}\left(2-2\text{f}\right)\right)\\
+ & =\frac{1}{2\pi}\left(2\text{f}-\text{f}^{2}\right)^{\frac{1}{2}}\left(\left(2\text{f}-4\right)+\left(\text{f}^{2}-4\text{f}+4\right)\left(\frac{1}{2}\right)\left(2\text{f}-\text{f}^{2}\right)^{-1}\left(2-2\text{f}\right)\right)\\
+ & =\frac{1}{2\pi}\left(2\text{f}-\text{f}^{2}\right)^{\frac{1}{2}}\left(2\text{f}-4+\left(\text{f}^{2}-4\text{f}+4\right)\left(2\text{f}-\text{f}^{2}\right)^{-1}\left(1-\text{f}\right)\right)\\
+ & =\frac{1}{2\pi}\left(2\text{f}-\text{f}^{2}\right)^{\frac{1}{2}}\left(2\text{f}-4+\frac{\left(\text{f}^{2}-4\text{f}+4\right)\left(1-\text{f}\right)}{2\text{f}-\text{f}^{2}}\right)\\
+ & =\frac{1}{2\pi}\left(2\text{f}-\text{f}^{2}\right)^{\frac{1}{2}}\left(2\text{f}-4+\frac{-\text{f}^{3}+4\text{f}^{2}-4\text{f}+\text{f}^{2}-4\text{f}+4}{2\text{f}-\text{f}^{2}}\right)\\
+ & =\frac{1}{2\pi}\left(2\text{f}-\text{f}^{2}\right)^{\frac{1}{2}}\left(2\text{f}-4+\frac{-\text{f}^{3}+5\text{f}^{2}-8\text{f}+4}{2\text{f}-\text{f}^{2}}\right)\\
+ & =\frac{1}{2\pi}\left(2\text{f}-\text{f}^{2}\right)^{\frac{1}{2}}\left(2\text{f}-4+\text{f}-3+\frac{-2\text{f}+4}{2\text{f}-\text{f}^{2}}\right)\\
+ & =\frac{1}{2\pi}\left(2\text{f}-\text{f}^{2}\right)^{\frac{1}{2}}\left(3\text{f}-7+\frac{-2\text{f}+4}{2\text{f}-\text{f}^{2}}\right)
+\end{aligned}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+Since 
+\begin_inset Formula $\ddf=0$
+\end_inset
+
+:
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Formula 
+\begin{equation}
+\begin{aligned}\left(2\text{f}-\text{f}^{2}\right)^{\frac{1}{2}} & =0 & 3\text{f}-7+\frac{-2\text{f}+4}{2\text{f}-\text{f}^{2}} & =0\\
+2\text{f}-\text{f}^{2} & =0 & \left(3\text{f}-7\right)\text{\left(2\text{f}-\text{f}^{2}\right)}-2\text{f}+4 & =0\\
+\therefore\text{f}=0\text{ (rej.)}\text{ or }\text{f} & =2\text{ (rej.)} & 6\text{f}^{2}-3\text{f}^{3}-14\text{f}+7\text{f}^{2}-2\text{f}+4 & =0\\
+ &  & -3\text{f}^{3}+13\text{f}^{2}-16\text{f}+4 & =0\\
+ &  & -\left(\text{f}-2\right)^{2}\left(3\text{f}-1\right) & =0\\
+ &  & \text{f}-2=0\text{ or }3\text{f}-1 & =0\\
+ &  & \text{f}=2\text{ (rej.)}\text{ or }\text{f} & =\frac{1}{3}
+\end{aligned}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+When f 
+\begin_inset Formula $=\frac{1}{3}:$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Formula 
+\begin{equation}
+\begin{aligned}v(\text{f}) & =\left(\frac{\frac{\text{1}}{3}^{2}-4\left(\frac{1}{3}\right)+4}{2\pi}\right)\left(\sqrt{2\left(\frac{1}{3}\right)-\frac{1}{3}^{2}}\right)\\
+ & =\frac{25}{18\pi}\sqrt{\frac{5}{9}}\\
+ & \approx0.330\text{ units}^{3}\text{ (3 s.f.)}
+\end{aligned}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+Therefore the value of f that maximizes volume is 
+\begin_inset Formula $\frac{\ensuremath{1}}{3}$
+\end_inset
+
+ and the maximum value of volume is 
+\begin_inset Formula $\frac{25}{18\pi}\sqrt{\frac{5}{9}}$
+\end_inset
+
+ units
+\begin_inset Formula $^{3}$
+\end_inset
+
+.
+ The length of the flaps that maximizes volume of the cylinder is 
+\begin_inset Formula $\frac{1}{3}$
+\end_inset
+
+ the radius of the disc.
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Errors and Corrections
+\end_layout
+
+\begin_layout Standard
+2026-12-06:
+ Major error with flaps,
+ value for height of the cylinder is false
+\end_layout
+
+\begin_layout Standard
+2026-12-08:
+ 
+\end_layout
+
+\begin_layout Itemize
+Spelling error:
+ Corrected 
+\begin_inset Quotes eld
+\end_inset
+
+maxima
+\begin_inset Quotes erd
+\end_inset
+
+ to 
+\begin_inset Quotes eld
+\end_inset
+
+maximum
+\begin_inset Quotes erd
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Renamed 
+\begin_inset Quotes eld
+\end_inset
+
+burrito
+\begin_inset Quotes erd
+\end_inset
+
+ to 
+\begin_inset Quotes eld
+\end_inset
+
+shawarma
+\begin_inset Quotes erd
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Removed erroneous sentence:
+ 
+\begin_inset Quotes eld
+\end_inset
+
+...(The net is not completely enclosed by the disc,
+ for reasons explained later.)
+\begin_inset Quotes erd
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+2026-12-09:
+\end_layout
+
+\begin_layout Itemize
+Finished v2.1 major revision:
+ new equation,
+ new diagram,
+ new differentiation.
+\end_layout
+
+\begin_layout Standard
+2026-12-10:
+\end_layout
+
+\begin_layout Itemize
+Cross-checked with Wolfram|Alpha connected to ChatGPT;
+ corrections and improvements in phrasing and valid values of f 
+\end_layout
+
+\begin_layout Itemize
+Altered fig.
+ 6 to create outline of rectangle net;
+ more clear
+\end_layout
+
+\begin_layout Section
+Printable Paper Model of Shawarma
+\end_layout
+
+\begin_layout Standard
+Attached here is a printable paper model of the disc that is folded to form the shawarma.
+ Cut out the model along the circumference of the circle.
+ Overlap region X and region Y,
+ gluing X above Y to form a cylindrical shape.
+ (Not all of region X will overlap region Y;
+ this is intended behavior.)
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement p
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+\backslash
+makebox[0pt][c]{
+\end_layout
+
+\end_inset
+
+
+\begin_inset Graphics
+	filename h and the pythagorean theorem_cutout model.svg
+	width 16cm
+
+\end_inset
+
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset Note Comment
+status collapsed
+
+\begin_layout Plain Layout
+This TeX code allows the figure to ignore the margins and grow larger than it previously could
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Printable model.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+\backslash
+clearpage
+\backslash
+null
+\backslash
+thispagestyle{empty}
+\backslash
+clearpage
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Note Comment
+status collapsed
+
+\begin_layout Plain Layout
+This TeX code creates a new blank page so that the opposite side of the page with the printable model is blank
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document

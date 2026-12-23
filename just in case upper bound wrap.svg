@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   sodipodi:docname="just in case upper bound wrap.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.78751403"
+     inkscape:cx="397.45324"
+     inkscape:cy="561.25984"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="1358"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g14"
+       transform="translate(-187.34038,-24.592614)">
+      <path
+         id="ellipse1"
+         style="fill:none;stroke:#000000;stroke-width:0.600001;stroke-linejoin:bevel"
+         d="M 239.10477,306.38689 A 57.729187,19.243063 0 0 1 181.37558,287.14383"
+         transform="rotate(-15)" />
+      <path
+         id="path16"
+         style="fill:none;stroke:#000000;stroke-width:0.600001;stroke-linejoin:bevel"
+         d="m 296.83395,287.14383 v 0 a 57.729187,19.243063 0 0 1 -53.35448,19.18773"
+         transform="rotate(-15)" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.600001;stroke-linejoin:bevel"
+         d="M 249.51365,91.200953 V 230.41619"
+         id="path3" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.600001;stroke-linejoin:bevel"
+         d="M 361.03787,61.318126 V 200.53336"
+         id="path9" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.600001;stroke-linejoin:bevel"
+         d="M 310.25623,94.846911 V 234.06214"
+         id="path10" />
+      <path
+         style="fill:#ff2a2a;stroke:#000000;stroke-width:0.600001;stroke-linejoin:bevel"
+         d="M 314.46755,93.661207 V 232.87644"
+         id="path11" />
+      <path
+         id="path14"
+         style="fill:none;stroke:#000000;stroke-width:0.600001;stroke-linejoin:bevel"
+         d="m 289.64307,134.04665 a 57.729187,19.243063 0 0 1 43.22244,18.62559 v 0 a 57.729187,19.243063 0 0 1 -53.35449,19.18773"
+         transform="rotate(-15)" />
+      <path
+         id="path13"
+         style="fill:none;stroke:#000000;stroke-width:0.600001;stroke-linejoin:bevel"
+         d="m 285.36703,133.73377 a 57.729187,19.243063 0 0 1 4.27604,0.31288"
+         transform="rotate(-15)" />
+      <path
+         id="path12"
+         style="fill:none;stroke:#000000;stroke-width:0.600001;stroke-linejoin:bevel"
+         d="m 275.13632,171.9153 a 57.729187,19.243063 0 0 1 -57.72918,-19.24306 57.729187,19.243063 0 0 1 57.72918,-19.24306 57.729187,19.243063 0 0 1 10.23071,0.30459"
+         transform="rotate(-15)" />
+    </g>
+    <path
+       id="path1"
+       style="fill:none;stroke:#000000;stroke-width:0.600001;stroke-linejoin:bevel"
+       d="m 112.3105,268.03419 a 19.243063,57.729187 75 0 1 -4.21133,1.18567 19.243063,57.729187 75 0 1 -60.742573,-3.64596 19.243063,57.729187 75 0 1 50.781636,-33.52878 19.243063,57.729187 75 0 1 60.742587,3.64596 v 0 a 19.243063,57.729187 75 0 1 -46.57033,32.34308" />
+  </g>
+</svg>
