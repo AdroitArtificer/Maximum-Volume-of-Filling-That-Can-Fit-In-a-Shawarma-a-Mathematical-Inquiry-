@@ -1,0 +1,2 @@
+# Maximum-Volume-of-Filling-That-Can-Fit-In-a-Shawarma-a-Mathematical-Inquiry-
+This repository holds my math paper's Lyx, svg and image files. The entirety of the paper was written by my own hand. The document was written in LyX and the graphics created in Inkscape. No AI was used to generate images, text or otherwise in the paper. Chat-GPT with a Wolfram|Alpha plugin was used to check for grammatical and mathematical errors.
